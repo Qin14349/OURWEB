@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, shrink-to-fit=no">
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="light-content">
+    <meta name="apple-touch-fullscreen" content="yes">
+    <title>For My Love 💕</title>
+    
+    <!-- Cache busting meta tags -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    
+    <link rel="stylesheet" href="styles.css?v=20241024-v4">
+    
+    <!-- PWA Manifest -->
+    <!-- Disabled for deployment: <link rel="manifest" href="manifest.json"> -->
+    
+    <!-- Theme Colors -->
+    <meta name="theme-color" content="#ff69b4">
+    <meta name="msapplication-TileColor" content="#ff69b4">
+    
+    <!-- iOS PWA Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="light-content">
+    <meta name="apple-mobile-web-app-title" content="Our Love">
+    <meta name="apple-touch-fullscreen" content="yes">
+    
+    <!-- Icons for various devices -->
+    <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgdmlld0JveD0iMCAwIDE4MCAxODAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiBmaWxsPSIjZmZjMGNiIiByeD0iMjAiLz4KPHN0eWxlPjx0ZXh0IHg9IjkwIiB5PSIxMTAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI3MCIgZmlsbD0iI2ZmNjliNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+💖PC90ZXh0Pgo8L3N2Zz4K">
+    <link rel="apple-touch-icon" sizes="152x152" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUyIiBoZWlnaHQ9IjE1MiIgdmlld0JveD0iMCAwIDE1MiAxNTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxNTIiIGhlaWdodD0iMTUyIiBmaWxsPSIjZmZjMGNiIiByeD0iMTUiLz4KPHN0eWxlPjx0ZXh0IHg9Ijc2IiB5PSI5NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjYwIiBmaWxsPSIjZmY2OWI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5KSPC90ZXh0Pgo8L3N2Zz4K">
+    <link rel="apple-touch-icon" sizes="120x120" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjZmZjMGNiIiByeD0iMTAiLz4KPHN0eWxlPjx0ZXh0IHg9IjYwIiB5PSI3NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjQ4IiBmaWxsPSIjZmY2OWI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5KSPC90ZXh0Pgo8L3N2Zz4K">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBmaWxsPSIjZmZjMGNiIi8+Cjx0ZXh0IHg9IjE2IiB5PSIyMCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE4IiBmaWxsPSIjZmY2OWI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5KSPC90ZXh0Pgo8L3N2Zz4K">
+    
+    <!-- Android Chrome -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Our Love">
+    
+    <!-- Microsoft Tiles -->
+    <meta name="msapplication-TileImage" content="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiBmaWxsPSIjZmZjMGNiIi8+Cjx0ZXh0IHg9IjcyIiB5PSI5MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjU2IiBmaWxsPSIjZmY2OWI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7wn5KSPC90ZXh0Pgo8L3N2Zz4K">
+    
+    <!-- Prevent zooming -->
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="date=no">
+    <meta name="format-detection" content="address=no">
+    <meta name="format-detection" content="email=no">
+</head>
+<body>
+    <!-- Password Protection Modal -->
+    <div id="passwordModal" class="password-modal" style="display: flex;">
+        <div class="modal-content">
+            <div class="heart-animation">💖</div>
+            <h2>Enter Our Special Date</h2>
+            <p>When did we officially become us?</p>
+            <input type="password" id="passwordInput" placeholder="MMDDYY" maxlength="6">
+            <button id="submitPassword">Enter</button>
+            <p id="passwordError" class="error-message"></p>
+        </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music/TINGIN 2.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Section Music -->
+    <audio id="sectionMusic" loop>
+        <!-- Source will be set dynamically -->
+    </audio>
+
+    <!-- Startup Welcome Page -->
+    <div id="startupPage" class="startup-page" style="display: none;">
+        <div class="startup-content">
+            <div class="startup-hearts">
+                <div class="big-heart">💖</div>
+            </div>
+            <h1>Welcome to Our Love Story</h1>
+            <p>A special place created just for you...</p>
+            <div class="startup-message">
+                <p>"Every love story is beautiful, but ours is my favorite."</p>
+            </div>
+            <div class="section-choices">
+                <h3>Where would you like to go first?</h3>
+                <div class="choice-buttons">
+                    <button class="choice-btn" data-section="message">
+                        <span class="choice-icon">💌</span>
+                        <span class="choice-text">Read My Message</span>
+                        <span class="choice-description">A heartfelt letter for you</span>
+                    </button>
+                    <button class="choice-btn" data-section="memories">
+                        <span class="choice-icon">📸</span>
+                        <span class="choice-text">Our Memories</span>
+                        <span class="choice-description">Photos and videos of us</span>
+                    </button>
+                    <button class="choice-btn" data-section="notes">
+                        <span class="choice-icon">💭</span>
+                        <span class="choice-text">My Notes for You</span>
+                        <span class="choice-description">Sweet thoughts and promises</span>
+                    </button>
+                    <button class="choice-btn" data-section="music">
+                        <span class="choice-icon">🎵</span>
+                        <span class="choice-text">Our Soundtrack</span>
+                        <span class="choice-description">Music that defines us</span>
+                    </button>
+                </div>
+                <button id="enterSiteBtn" class="enter-all-btn">
+                    <span>Or Explore Everything</span>
+                    <div class="btn-hearts">✨</div>
+                </button>
+            </div>
+        </div>
+        <div class="startup-floating-cats">
+            <div class="floating-cat"><img src="assets/cats/03fc61cdb3fbb12a3bd6dd41963a0895.jpg" alt="cat"></div>
+            <div class="floating-cat"><img src="assets/cats/281a1bcee61bc59badf22a76d5e1b7f0.jpg" alt="cat"></div>
+            <div class="floating-cat"><img src="assets/cats/download (1).png" alt="cat"></div>
+            <div class="floating-cat"><img src="assets/cats/download (2).png" alt="cat"></div>
+            <div class="floating-cat"><img src="assets/cats/download (3).png" alt="cat"></div>
+        </div>
+    </div>
+
+    <!-- Main Website Content -->
+    <div id="mainContent" style="display: none;">
+        <!-- Navigation -->
+        <nav class="navigation">
+            <div class="nav-container">
+                <div class="logo">Our Love WEB 💕</div>
+                <div class="nav-buttons">
+                    <button class="nav-btn active" data-section="message">My Message</button>
+                    <button class="nav-btn" data-section="memories">Our Memories</button>
+                    <button class="nav-btn" data-section="notes">My Notes</button>
+                    <button class="nav-btn" data-section="music">Our Music</button>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Section 1: My Message -->
+        <section id="message" class="section active">
+            <div class="container">
+                <div class="section-header">
+                    <h1>💌 My Heart to You</h1>
+                    <div class="hearts-decoration">💖 💕 💖</div>
+                </div>
+                
+                <!-- Message Choice Buttons -->
+                <div class="message-choice-container">
+                    <div class="choose-header">CHOOSE</div>
+                    <button class="message-choice-btn" data-category="love">LOVE LETTER</button>
+                    <button class="message-choice-btn" data-category="motivation">MOTIVATION</button>
+                    <button class="message-choice-btn" data-category="supermotivation">SUPER MOTIVATION</button>
+                    <button class="message-choice-btn" data-category="appreciation">APPRECIATION</button>
+                    <button id="regretBtn" class="message-choice-btn regret-choice">MY REGRET LETTER</button>
+                </div>
+                
+                <div class="message-content" style="display: none;">
+                    <button id="backToChoicesBtn" class="back-to-choices-btn">← Back to Choices</button>
+                    
+                    <!-- Motivation Category -->
+                    <div class="message-category" id="motivation-messages">
+                        <div class="message-text">
+                            <h2>Motivation</h2>
+                            
+                            <p>Hi love,</p>
+                            
+                            <p>Ako 'to, si Qin. Gusto ko lang simulan ito sa isang bagay na alam kong kailangan mong marinig, kahit ilang beses mo nang narinig sa iba, kahit ilang beses mo nang narinig sa akin. Gusto ko lang sabihin, mula sa pinaka-loob ng puso ko, na kahit anong mangyari sa buhay mo, kahit ilang beses kang madapa, kahit mawalan ka ng gana, kahit mapuno ka ng takot o lungkot, andito ako. Hindi lang ngayon, hindi lang sa mga panahon na masaya ka o kumpleto ang paligid mo, pero sa bawat oras na kailangan mo ng kakampi, andito ako. Andito ako hindi dahil may obligasyon ako, hindi rin dahil may inaasahan akong kapalit, kundi dahil totoo ang pagmamahal ko sayo. Simple lang, pero sobrang dami ng ibig sabihin: habang may ako, hindi ka nag-iisa.</p>
+                            
+                            <p>Alam mo love, minsan naiisip ko, hindi ko man palaging masabi o ipakita sa tamang paraan, sobrang proud ako sa'yo. Sa lahat ng pinagdadaanan mo, sa lahat ng laban mo na hindi ko man nakikita, alam kong pinipilit mong lumaban pa rin. Alam kong kahit pagod ka na minsan, kahit gusto mo nang sumuko, bumabangon ka pa rin. At para sakin, sobrang lakas mo. Sobrang respeto ko sa'yo. Kasi kahit na maraming bagay sa mundo na nakakapagod, kahit na maraming pressures na hindi mo nakokontrol, nakakayanan mo pa rin. At hindi ko lang gusto na malaman mo 'to, gusto kong ramdam mo. Gusto kong maramdaman mo sa bawat salita, sa bawat pahina ng liham na ito, na may isa sa mundo na naniniwala sayo, naniniwala sa kakayahan mo, naniniwala sa tibay ng puso mo kahit minsan parang malabo na.</p>
+                            
+                            <div class="message-highlight">
+                                <p><strong>Pero gusto kong tandaan mo to ha, love: okay lang mapagod. Okay lang umiyak. Okay lang magpahinga. Hindi mo kailangang maging matatag palagi, kasi tao ka lang din. Hindi porke't may mga tao sa paligid mo na naghihintay ng malakas na ikaw, ibig sabihin kailangan mong itago yung pagod at sakit mo. At sa mga panahon na hindi mo na kaya, sana maalala mo ako. Kasi andito ako, handang yakapin ka kahit basag ka na, handang hawakan ka kahit nanginginig ka sa takot o lungkot, handang sumabay sa'yo sa bawat hinagpis na bumabalot sa puso mo. Hindi ko lang gusto maging parte ng mga masayang araw mo, gusto kong maging kasama mo rin sa mga oras na hirap kang ngumiti, sa mga sandali na pakiramdam mo wala nang dahilan para lumaban.</strong></p>
+                            </div>
+                            
+                            <p>Kung kailangan mo ng makikinig, ako yon. Kung kailangan mo ng tatawa sa mga corny jokes mo, ako pa rin yon. Kung kailangan mo lang ng katahimikan sa tabi mo habang umiiyak ka, ako iyon din. Kasi hindi ko lang gusto na maging parte ng mundong nakikita mo, gusto kong maging kanlungan mo. Gusto kong maging yung tao na kahit hindi nakikita ng iba, nakikita ka at naiintindihan ka. Hindi mo kailangang magsalita para ipakita ang nararamdaman mo, kasi mararamdaman mo sa paraan ng pagkakaintindi ko sa'yo.</p>
+                            
+                            <div class="message-quote">
+                                <p>"Alam mo love, minsan naiisip ko, unfair ang mundo sayo. Kasi napakarami mong binibigay sa iba, sobrang dami ng effort mo, sobrang dami ng pagmamahal mo, pero minsan nakakaligtaan mong alagaan sarili mo. Nakakaligtaan mong bigyan sarili mo ng pahinga, nakakaligtaan mong sabihin sa sarili mo na okay lang humina minsan. Kaya please, kahit ayaw mo pakinggan ang kahit sino, pakinggan mo ako: alagaan mo sarili mo. Hindi dahil selfish ako, kundi dahil mahal kita. Gusto kong makita kang masaya, kahit minsan hindi ako yung dahilan. Gusto kong makita na naglalakad ka sa mundo na hindi bitbit ang labis na pasanin ng lahat, kundi may lakas ka, may kapayapaan sa puso mo, kahit na alam kong hindi madali."</p>
+                            </div>
+                            
+                            <p>Minsan naiisip ko rin, love, kung paano ka nagiging matatag sa kabila ng lahat. Paano mo kaya iniipit ang sarili mo sa bawat laban at hindi ka sumusuko, kahit na marami nang sumuko na. Nakakatuwa at nakakatuwa rin, kasi sa sobrang lakas mo, hindi ko maiwasang ma-inspire. Sobrang laki ng respeto ko sa tibay mo. Alam kong marami kang pinagdadaanan na hindi mo na ipinapakita sa iba, pero ramdam ko. Ramdam ko kahit hindi mo sinasabi, ramdam ko sa bawat titig, sa bawat maliit na kilos, sa bawat saglit ng pagod mo. At gusto kong malaman mo, love, na hindi ka nag-iisa sa mga laban na iyon. Andito ako, sa tabi mo, handang sabayan ka.</p>
+                            
+                            <p>Hindi ko man maalis ang lahat ng sakit sa mundo mo, hindi ko man mapigilan ang lahat ng problema, pero pwede kitang alalayan. Pwede kitang samahan. Pwede kitang hawakan kapag nanghihina ka, pwede kitang yakapin kapag pakiramdam mo wala ka nang kakampi, pwede kitang paalalahanan na may isa pa ring tao sa mundo na handang magmahal sayo ng walang kondisyon.</p>
+                            
+                            <p>At alam mo love, hindi lang ito basta pagmamahal. Hindi lang ito basta sinabi o isinulat. Totoo ito. Totoo na kahit may flaws ka, kahit may takot ka, kahit may doubts ka, mahal kita. Mahal kita hindi dahil madali, hindi dahil perfect ka, hindi dahil laging masaya o maayos ang lahat, kundi dahil ikaw. Ikaw na may flaws, ikaw na minsan natatakot, ikaw na minsan hindi sigurado sa sarili mo, ikaw na minsan may pagod na hindi kayang ilihim sa mundo. Mahal kita. Simple lang, pero malalim ang ibig sabihin. Mahal kita, kasi nakita ko kung sino ka sa loob, at yun ang pinakamahalaga.</p>
+                            
+                            <p>Gusto ko rin sabihin, love, na kahit minsan nagkukulang ako, kahit minsan may pagkukulang ako sa pagpapakita ng pagmamahal ko, kahit minsan hindi ko nasasabi ang lahat ng gusto kong sabihin, tandaan mo na totoo lahat ng nararamdaman ko. Hindi ko lang laging alam kung paano ipapakita sa tama o sapat na paraan, pero palagi kong iniisip ang best para sa'yo. Palagi kong iniisip kung paano ka magiging masaya, kahit minsan hindi ko alam kung paano. At sa kabila ng lahat, kahit ilang beses akong magkamali, kahit ilang beses akong magkulang, pipiliin pa rin kitang mahalin. Pipiliin pa rin kitang alagaan. Pipiliin pa rin kitang samahan sa bawat hakbang mo.</p>
+                            
+                            <div class="message-promise">
+                                <p><strong>Kapag dumating yung araw na parang lahat nagbago, gusto kong maging yung isa na hindi. Kapag lahat nag-let go, ako yung pipili pa rin na kumapit. Kapag lahat nang iwan, ako yung babalik pa rin sayo. Hindi ako perfect, oo, pero totoo ako sayo, at minsan, yun lang naman talaga ang kailangan. Minsan hindi mo kailangan ng perfect na tao, minsan kailangan mo lang ng totoo, minsan kailangan mo lang ng tao na handang maging matatag para sayo, kahit ang mundo ay pabagsak.</strong></p>
+                            </div>
+                            
+                            <p>Gusto ko rin, love, na malaman mo na hindi ko sinusubukan palitan ang mundo mo o ang problema mo. Hindi ko sinusubukan baguhin ang lahat sa paligid mo. Ang gusto ko lang, simple: gusto kong maramdaman mo na may isang tao sa mundo na hindi ka hahayaang mag-isa. Na may isang tao sa mundo na pipiliin kang hawakan sa oras ng bagyo, pipiliin kang yakapin sa oras ng dilim, pipiliin kang samahan kahit sa tahimik na sandali. Gusto kong maramdaman mo na may kanlungan ka sa akin.</p>
+                            
+                            <p>At alam mo, love, sobrang dami ko pang gustong sabihin pero nahihirapan akong i-express lahat sa mga salita. Kasi paano mo masusukat ang dami ng pagmamahal na hindi nabibigkas, paano mo mailalarawan ang kabuuan ng pang-unawa, ang lalim ng pag-intindi, ang tibay ng commitment sa isang tao na hindi perpekto pero totoo sa'yo? Kaya sinusubukan ko lang sa paraang kaya ko: sa pamamagitan ng mga salita, sa pamamagitan ng mga liham na katulad nito, sa pamamagitan ng pagiging consistent sa pagmamahal ko sayo, kahit simpleng paraan lang, kahit tahimik, kahit minsan hindi mo nakikita.</p>
+                            
+                            <div class="message-final">
+                                <p><strong>Mahal kita hindi dahil madali, mahal kita dahil ikaw. Mahal kita dahil totoo ka sa sarili mo, dahil nakita ko kung sino ka sa loob. Mahal kita hindi dahil perfect ang mundo mo, kundi dahil kahit imperfect, pinipili mong maging mabuti, pinipili mong lumaban, pinipili mong magmahal sa kabila ng lahat. At kahit anong mangyari, kahit saan ka mapunta, tandaan mo, hindi mo kailangang harapin ang mundo mag-isa. Kasi habang may ako, may tahanan ka.</strong></p>
+                                
+                                <p>Love, please tandaan mo na sa bawat pag-ikot ng mundo, sa bawat problema na darating, sa bawat pagod na bumabalot sa puso mo, may isa akong Qin na lagi mong maaasahan. Yung Qin na hindi lang nandiyan sa mga masasayang araw, kundi mas lalo sa mga malulungkot na sandali. Yung Qin na kahit gaano ka pa magbago, mamahalin ka pa rin. Yung Qin na pipiliing maging kasama mo sa kabila ng lahat, sa kabila ng flaws, sa kabila ng uncertainties.</p>
+                                
+                                <p>Hindi ako nandito para gawing perfect ang lahat ng bagay, hindi ako nandito para alisin ang lahat ng problema mo. Nandito ako dahil totoo ang pagmamahal ko. Nandito ako dahil gusto kong makita kang lumakas, lumaban, at magmahal sa sarili mo tulad ng pagmamahal mo sa iba. Nandito ako dahil mahal kita, hindi sa salita lang, kundi sa gawa, sa consistency, sa pang-unawa, sa tibay ng commitment na hindi nakikita ng iba pero ramdam ng puso mo.</p>
+                                
+                                <p>Kaya love, huwag mong kalimutan: may isang Qin na laging nagmamahal sayo, tahimik man o hindi, sa mga tawa mo o sa mga luha mo. May isang Qin na pipiliing maging kasama mo, hindi lang sa mga panahong madali, kundi lalo sa mga panahong mahirap. May isang Qin na hindi hahayaan kang mag-isa, kahit gaano kabigat ang mundo sa likod mo.</p>
+                                
+                                <p><em>Mahal kita, hindi dahil madali, hindi dahil laging tama, hindi dahil walang problema. Mahal kita dahil ikaw. Mahal kita dahil sa kabuuan ng pagkatao mo, sa bawat flaw at bawat lakas mo, sa bawat takot at bawat pag-asa mo. Mahal kita, hindi dahil gusto ko, kundi dahil kailangan kong mahalin ka.</em></p>
+                                
+                                <p><strong>At kahit ano pa mangyari, kahit saan ka pa dalhin ng buhay, tandaan mo, love: habang may ako, may tahanan ka.</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Super Motivation Category -->
+                    <div class="message-category" id="supermotivation-messages">
+                        <div class="message-text">
+                            <h2>Super Motivation</h2>
+                            
+                            <p>Hi love,</p>
+                            
+                            <p>Ako 'to, si Qin. Gusto ko lang simulan ito sa isang bagay na alam kong kailangan mong marinig, kahit ilang beses mo nang narinig sa iba, kahit ilang beses mo nang narinig sa akin. Gusto ko lang sabihin, mula sa pinaka-loob ng puso ko, na kahit anong mangyari sa buhay mo, kahit ilang beses kang madapa, kahit mawalan ka ng gana, kahit mapuno ka ng takot o lungkot, andito ako. Hindi lang ngayon, hindi lang sa mga panahon na masaya ka o kumpleto ang paligid mo, pero sa bawat oras na kailangan mo ng kakampi, andito ako. Andito ako hindi dahil may obligasyon ako, hindi rin dahil may inaasahan akong kapalit, kundi dahil totoo ang pagmamahal ko sayo. Simple lang, pero sobrang dami ng ibig sabihin: habang may ako, hindi ka nag-iisa.</p>
+                            
+                            <p>Alam mo love, minsan naiisip ko, hindi ko man palaging masabi o ipakita sa tamang paraan, sobrang proud ako sa'yo. Sa lahat ng pinagdadaanan mo, sa lahat ng laban mo na hindi ko man nakikita, alam kong pinipilit mong lumaban pa rin. Alam kong kahit pagod ka na minsan, kahit gusto mo nang sumuko, bumabangon ka pa rin. At para sakin, sobrang lakas mo. Sobrang respeto ko sa'yo. Kasi kahit na maraming bagay sa mundo na nakakapagod, kahit na maraming pressures na hindi mo nakokontrol, nakakayanan mo pa rin. At hindi ko lang gusto na malaman mo 'to, gusto kong ramdam mo. Gusto kong maramdaman mo sa bawat salita, sa bawat pahina ng liham na ito, na may isa sa mundo na naniniwala sayo, naniniwala sa kakayahan mo, naniniwala sa tibay ng puso mo kahit minsan parang malabo na.</p>
+                            
+                            <div class="message-highlight">
+                                <p><strong>Pero gusto kong tandaan mo to ha, love: okay lang mapagod. Okay lang umiyak. Okay lang magpahinga. Hindi mo kailangang maging matatag palagi, kasi tao ka lang din. Hindi porke't may mga tao sa paligid mo na naghihintay ng malakas na ikaw, ibig sabihin kailangan mong itago yung pagod at sakit mo. At sa mga panahon na hindi mo na kaya, sana maalala mo ako. Kasi andito ako, handang yakapin ka kahit basag ka na, handang hawakan ka kahit nanginginig ka sa takot o lungkot, handang sumabay sa'yo sa bawat hinagpis na bumabalot sa puso mo. Hindi ko lang gusto maging parte ng mga masayang araw mo, gusto kong maging kasama mo rin sa mga oras na hirap kang ngumiti, sa mga sandali na pakiramdam mo wala nang dahilan para lumaban.</strong></p>
+                            </div>
+                            
+                            <p>Kung kailangan mo ng makikinig, ako yon. Kung kailangan mo ng tatawa sa mga corny jokes mo, ako pa rin yon. Kung kailangan mo lang ng katahimikan sa tabi mo habang umiiyak ka, ako iyon din. Kasi hindi ko lang gusto na maging parte ng mundong nakikita mo, gusto kong maging kanlungan mo. Gusto kong maging yung tao na kahit hindi nakikita ng iba, nakikita ka at naiintindihan ka. Hindi mo kailangang magsalita para ipakita ang nararamdaman mo, kasi mararamdaman mo sa paraan ng pagkakaintindi ko sa'yo.</p>
+                            
+                            <div class="message-quote">
+                                <p>"Alam mo love, minsan naiisip ko, unfair ang mundo sayo. Kasi napakarami mong binibigay sa iba, sobrang dami ng effort mo, sobrang dami ng pagmamahal mo, pero minsan nakakaligtaan mong alagaan sarili mo. Nakakaligtaan mong bigyan sarili mo ng pahinga, nakakaligtaan mong sabihin sa sarili mo na okay lang humina minsan. Kaya please, kahit ayaw mo pakinggan ang kahit sino, pakinggan mo ako: alagaan mo sarili mo. Hindi dahil selfish ako, kundi dahil mahal kita. Gusto kong makita kang masaya, kahit minsan hindi ako yung dahilan. Gusto kong makita na naglalakad ka sa mundo na hindi bitbit ang labis na pasanin ng lahat, kundi may lakas ka, may kapayapaan sa puso mo, kahit na alam kong hindi madali."</p>
+                            </div>
+                            
+                            <p>Minsan naiisip ko rin, love, kung paano ka nagiging matatag sa kabila ng lahat. Paano mo kaya iniipit ang sarili mo sa bawat laban at hindi ka sumusuko, kahit na marami nang sumuko na. Nakakatuwa at nakakatuwa rin, kasi sa sobrang lakas mo, hindi ko maiwasang ma-inspire. Sobrang laki ng respeto ko sa tibay mo. Alam kong marami kang pinagdadaanan na hindi mo na ipinapakita sa iba, pero ramdam ko. Ramdam ko kahit hindi mo sinasabi, ramdam ko sa bawat titig, sa bawat maliit na kilos, sa bawat saglit ng pagod mo. At gusto kong malaman mo, love, na hindi ka nag-iisa sa mga laban na iyon. Andito ako, sa tabi mo, handang sabayan ka.</p>
+                            
+                            <p>Hindi ko man maalis ang lahat ng sakit sa mundo mo, hindi ko man mapigilan ang lahat ng problema, pero pwede kitang alalayan. Pwede kitang samahan. Pwede kitang hawakan kapag nanghihina ka, pwede kitang yakapin kapag pakiramdam mo wala ka nang kakampi, pwede kitang paalalahanan na may isa pa ring tao sa mundo na handang magmahal sayo ng walang kondisyon.</p>
+                            
+                            <p>At alam mo love, hindi lang ito basta pagmamahal. Hindi lang ito basta sinabi o isinulat. Totoo ito. Totoo na kahit may flaws ka, kahit may takot ka, kahit may doubts ka, mahal kita. Mahal kita hindi dahil madali, hindi dahil perfect ka, hindi dahil laging masaya o maayos ang lahat, kundi dahil ikaw. Ikaw na may flaws, ikaw na minsan natatakot, ikaw na minsan hindi sigurado sa sarili mo, ikaw na minsan may pagod na hindi kayang ilihim sa mundo. Mahal kita. Simple lang, pero malalim ang ibig sabihin. Mahal kita, kasi nakita ko kung sino ka sa loob, at yun ang pinakamahalaga.</p>
+                            
+                            <p>Gusto ko rin sabihin, love, na kahit minsan nagkukulang ako, kahit minsan may pagkukulang ako sa pagpapakita ng pagmamahal ko, kahit minsan hindi ko nasasabi ang lahat ng gusto kong sabihin, tandaan mo na totoo lahat ng nararamdaman ko. Hindi ko lang laging alam kung paano ipapakita sa tama o sapat na paraan, pero palagi kong iniisip ang best para sa'yo. Palagi kong iniisip kung paano ka magiging masaya, kahit minsan hindi ko alam kung paano. At sa kabila ng lahat, kahit ilang beses akong magkamali, kahit ilang beses akong magkulang, pipiliin pa rin kitang mahalin. Pipiliin pa rin kitang alagaan. Pipiliin pa rin kitang samahan sa bawat hakbang mo.</p>
+                            
+                            <div class="message-promise">
+                                <p><strong>Kapag dumating yung araw na parang lahat nagbago, gusto kong maging yung isa na hindi. Kapag lahat nag-let go, ako yung pipili pa rin na kumapit. Kapag lahat nang iwan, ako yung babalik pa rin sayo. Hindi ako perfect, oo, pero totoo ako sayo, at minsan, yun lang naman talaga ang kailangan. Minsan hindi mo kailangan ng perfect na tao, minsan kailangan mo lang ng totoo, minsan kailangan mo lang ng tao na handang maging matatag para sayo, kahit ang mundo ay pabagsak.</strong></p>
+                            </div>
+                            
+                            <p>Gusto ko rin, love, na malaman mo na hindi ko sinusubukan palitan ang mundo mo o ang problema mo. Hindi ko sinusubukan baguhin ang lahat sa paligid mo. Ang gusto ko lang, simple: gusto kong maramdaman mo na may isang tao sa mundo na hindi ka hahayaang mag-isa. Na may isang tao sa mundo na pipiliin kang hawakan sa oras ng bagyo, pipiliin kang yakapin sa oras ng dilim, pipiliin kang samahan kahit sa tahimik na sandali. Gusto kong maramdaman mo na may kanlungan ka sa akin.</p>
+                            
+                            <p>At alam mo, love, sobrang dami ko pang gustong sabihin pero nahihirapan akong i-express lahat sa mga salita. Kasi paano mo masusukat ang dami ng pagmamahal na hindi nabibigkas, paano mo mailalarawan ang kabuuan ng pang-unawa, ang lalim ng pag-intindi, ang tibay ng commitment sa isang tao na hindi perpekto pero totoo sa'yo? Kaya sinusubukan ko lang sa paraang kaya ko: sa pamamagitan ng mga salita, sa pamamagitan ng mga liham na katulad nito, sa pamamagitan ng pagiging consistent sa pagmamahal ko sayo, kahit simpleng paraan lang, kahit tahimik, kahit minsan hindi mo nakikita.</p>
+                            
+                            <div class="message-final">
+                                <p><strong>Mahal kita hindi dahil madali, mahal kita dahil ikaw. Mahal kita dahil totoo ka sa sarili mo, dahil nakita ko kung sino ka sa loob. Mahal kita hindi dahil perfect ang mundo mo, kundi dahil kahit imperfect, pinipili mong maging mabuti, pinipili mong lumaban, pinipili mong magmahal sa kabila ng lahat. At kahit anong mangyari, kahit saan ka mapunta, tandaan mo, hindi mo kailangang harapin ang mundo mag-isa. Kasi habang may ako, may tahanan ka.</strong></p>
+                                
+                                <p>Love, please tandaan mo na sa bawat pag-ikot ng mundo, sa bawat problema na darating, sa bawat pagod na bumabalot sa puso mo, may isa akong Qin na lagi mong maaasahan. Yung Qin na hindi lang nandiyan sa mga masasayang araw, kundi mas lalo sa mga malulungkot na sandali. Yung Qin na kahit gaano ka pa magbago, mamahalin ka pa rin. Yung Qin na pipiliing maging kasama mo sa kabila ng lahat, sa kabila ng flaws, sa kabila ng uncertainties.</p>
+                                
+                                <p>Hindi ako nandito para gawing perfect ang lahat ng bagay, hindi ako nandito para alisin ang lahat ng problema mo. Nandito ako dahil totoo ang pagmamahal ko. Nandito ako dahil gusto kong makita kang lumakas, lumaban, at magmahal sa sarili mo tulad ng pagmamahal mo sa iba. Nandito ako dahil mahal kita, hindi sa salita lang, kundi sa gawa, sa consistency, sa pang-unawa, sa tibay ng commitment na hindi nakikita ng iba pero ramdam ng puso mo.</p>
+                                
+                                <p>Kaya love, huwag mong kalimutan: may isang Qin na laging nagmamahal sayo, tahimik man o hindi, sa mga tawa mo o sa mga luha mo. May isang Qin na pipiliing maging kasama mo, hindi lang sa mga panahong madali, kundi lalo sa mga panahong mahirap. May isang Qin na hindi hahayaan kang mag-isa, kahit gaano kabigat ang mundo sa likod mo.</p>
+                                
+                                <p><em>Mahal kita, hindi dahil madali, hindi dahil laging tama, hindi dahil walang problema. Mahal kita dahil ikaw. Mahal kita dahil sa kabuuan ng pagkatao mo, sa bawat flaw at bawat lakas mo, sa bawat takot at bawat pag-asa mo. Mahal kita, hindi dahil gusto ko, kundi dahil kailangan kong mahalin ka.</em></p>
+                                
+                                <p><strong>At kahit ano pa mangyari, kahit saan ka pa dalhin ng buhay, tandaan mo, love: habang may ako, may tahanan ka.</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Appreciation Category -->
+                    <div class="message-category" id="appreciation-messages">
+                        <div class="message-text">
+                            <h2>Appreciation</h2>
+                            
+                            <p>Hi love,</p>
+                            <p>It's me again, si Qin.</p>
+                            <p>Alam mo, minsan gusto ko lang huminto sandali at sabihin to nang buong puso: I appreciate you. Hindi lang minsan, hindi lang kapag okay tayo, pero palagi. Kahit yung mga araw na hindi mo nakikita, kahit yung mga gabi na hindi ko masabi, lagi kitang naaappreciate, sobra.</p>
+                            
+                            <p>Alam kong minsan iniisip mo na baka hindi. Na baka hindi ko napapansin lahat ng effort mo, o baka hindi ko pinapansin kung paano mo ako inaalagaan sa simpleng paraan. Pero love, mali yon. Napapansin ko lahat, kahit yung pinakamaliit na bagay.</p>
+                            <p>Yung simpleng "ingat ka" mo, yung tahimik mong pag intindi kapag hindi ako okay, yung mga moments na tinitiis mo lang kahit nasasaktan ka. Lahat yon, love. Lahat ng yon, ramdam ko.</p>
+                            
+                            <div class="message-highlight">
+                                <p><strong>And honestly, minsan naiisip ko kung gaano ako kaswerte na ikaw yung nandito. Kasi sa mundo na puno ng fake people, ikaw yung totoo. Hindi mo kailangang magsalita ng marami para maramdaman ko yung presence mo. Ikaw pa lang, sapat na.</strong></p>
+                            </div>
+                            
+                            <p>Hindi mo alam kung gaano kalaking bagay yung simpleng pag stay mo. Kasi love, minsan ang hirap na ng lahat, ang dami kong iniisip, ang dami kong pagod, pero pag naaalala kita, parang lahat gumagaan.</p>
+                            <p>Yung tipong kahit pagod ako, basta may "kamusta ka" galing sayo, parang okay na ulit lahat.</p>
+                            
+                            <div class="message-quote">
+                                <p>"Gusto kong malaman mo na hindi mo kailangang baguhin ang sarili mo para maappreciate kita. Kasi sa totoo lang, love, kung sino ka ngayon, sapat na."</p>
+                            </div>
+                            
+                            <p>Yung imperfections mo, yung mood swings mo, yung mga araw na tahimik ka lang, lahat yun part ng kung bakit kita mahal at naappreciate. Kasi totoo ka.</p>
+                            <p>Walang halong peke, walang pilit. Just you, and that's what makes you special.</p>
+                            
+                            <p>Alam mo love, sa dami ng tao sa mundo, ikaw yung isa sa mga rare na genuine. Yung marunong magmahal nang totoo, marunong umintindi kahit nasasaktan na, marunong tumawa kahit may pinagdadaanan.</p>
+                            <p>At gusto ko lang sabihin, I see you.</p>
+                            <p>I see your effort.</p>
+                            <p>I see your heart.</p>
+                            <p>I see how much you try, even when no one says thank you.</p>
+                            
+                            <div class="message-promise">
+                                <p><strong>So eto ako ngayon, sinasabi ko nang diretsahan: thank you, love.</strong></p>
+                                <p>Thank you for being patient with me.</p>
+                                <p>Thank you for staying even when I make it hard to.</p>
+                                <p>Thank you for making me feel loved in your own quiet way.</p>
+                                <p>Thank you for existing, kasi kung wala ka, ewan ko kung ganito pa rin ako ngayon.</p>
+                            </div>
+                            
+                            <p>Minsan kasi love, sa sobrang bilis ng mundo, nakakalimutan nating sabihin yung mga simpleng bagay, pero yun pala yung pinakaimportante. Kaya ngayon, gusto kong bumawi.</p>
+                            <p>I want you to know that you're not just appreciated, you're cherished.</p>
+                            <p>You're important, you're seen, you're enough.</p>
+                            
+                            <p>Kahit anong mangyari, kahit dumating yung araw na malayo tayo o tahimik na lang lahat, sana tandaan mo to.</p>
+                            <p>May isang Qin na laging proud sayo.</p>
+                            <p>Na kahit di araw araw magsabi ng "I love you," araw araw naman iniisip kung gaano ka kahalaga.</p>
+                            <p>Na kahit minsan hirap sa salita, totoo yung nararamdaman.</p>
+                            
+                            <div class="message-final">
+                                <p>Kasi love, hindi ko lang gusto na nandito ka, kailangan kita.</p>
+                                <p>Hindi dahil dependent ako, pero dahil naging parte ka na ng mga dahilan kung bakit gusto kong maging better.</p>
+                                <p>At para sakin, yun na yung pinakamatinding appreciation, kasi hindi mo lang ako pinasaya, tinulungan mo rin akong maging mas totoo sa sarili ko.</p>
+                                <p><strong>Kaya ayun, love, kahit ilang beses mo isipin na hindi mo deserve mahalin o maappreciate, wag mo kalimutan to ha, you do. Sobra. Lagi. Walang bawas kahit kailan.</strong></p>
+                                <p><em>Kasi habang may ako, may mag aappreciate sayo nang walang kapalit. And that's a promise.</em></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Love Letter Category -->
+                    <div class="message-category" id="love-messages">
+                        <div class="message-text">
+                            <h2>Love Letter</h2>
+                            
+                            <p>Hi love,</p>
+                            <p>It's me again, your annoying, makulit, clingy, and soft-hearted Qin. Alam kong narinig mo na 'to ilang beses pero gusto ko pa rin. Gusto kong ulit-ulitin, hindi dahil wala na akong ibang masabi, kundi kasi sa bawat ulit, mas totoo siya. Mas ramdam.</p>
+                            
+                            <p>Every time na naiisip kita, love, parang automatic na humihinga ulit 'yung araw ko. Minsan ang bigat ng mundo, parang sabay-sabay lahat ng problema, pero kapag ikaw na 'yung pumasok sa isip ko, bumabagal lahat. Biglang nagiging malinaw 'yung mga bagay. Parang ang hirap ipaliwanag pero 'pag ikaw, everything feels lighter.</p>
+                            
+                            <p>Ang daming araw na pagod ako, hindi lang sa gawain, kundi sa mga iniisip. Minsan gusto ko na lang tumahimik, mawala, hindi magsalita. Pero 'pag ikaw na 'yung nag-message, 'pag narinig ko lang 'yung pangalan mo, parang nabubura lahat ng mabigat. Hindi ko nga alam kung paano mo nagagawa, pero iba talaga 'yung presence mo. Hindi mo kailangang magsalita ng marami, hindi mo kailangang pilitin, kasi ikaw pa lang, sapat na.</p>
+                            
+                            <div class="message-highlight">
+                                <p><strong>Alam mo 'yung pakiramdam na kahit walang sinasabi, ramdam mo pa rin? Ganon tayo eh. Minsan tahimik lang, pero puno ng meaning 'yung pagitan ng mga salita. Parang kahit walang effort, gets mo na ako, at gets na kita.</strong></p>
+                            </div>
+                            
+                            <p>Minsan nga, love, naiisip ko kung paano mo nagawang pasukin 'yung mundo ko ng ganito kalalim. Kasi dati, takot akong magmahal ulit. Takot akong masaktan, takot akong hindi maintindihan. Pero nung dumating ka, parang nagbago lahat ng rhythm ng buhay ko. Biglang naging kalmado 'yung dati kong gulo.</p>
+                            
+                            <p>Hindi ko sinasabing madali ang lahat, kasi hindi naman. May mga araw pa rin na nagkakatampuhan tayo, na pareho tayong tahimik, na pareho tayong napapagod. Pero sa bawat ganung araw, mas lalo kong naiintindihan kung gaano kalalim 'yung koneksyon natin. Kasi kahit magulo, lagi pa rin nating pinipili ang isa't isa.</p>
+                            
+                            <p>At love, gusto kong sabihin na kahit hindi ko lagi maipakita, ang dami kong nararamdaman. Kapag nag-aalala ka sakin, ramdam ko 'yung sincerity. Kapag tinatanong mo kung kumain na ako, o kung okay lang ako, alam kong genuine ka. At 'yung mga simpleng ganung tanong, love, 'yun 'yung mga sandali na nagpaparamdam sakin na may nagmamahal sa'kin nang totoo.</p>
+                            
+                            <div class="message-quote">
+                                <p>"Hindi mo alam kung gaano kalaking bagay 'yon. Kasi minsan, sa dami ng ingay ng mundo, sa dami ng tao, ikaw lang 'yung nakakarinig ng tahimik kong mga sigaw."</p>
+                            </div>
+                            
+                            <p>Kaya kahit tahimik ako minsan, wag mong isipin na wala akong pake. Hindi ako palaging expressive, pero love, andun ka palagi sa isip ko. Minsan nga habang nakatingin lang ako sa kawalan, ikaw 'yung nasa loob ng utak ko, nakaikot sa isip ko, parang echo na hindi natatapos.</p>
+                            
+                            <p>Kahit saan ako mapunta, ikaw 'yung gusto kong balikan. Kahit anong mangyari, ikaw 'yung gusto kong maramdaman. Kasi sa gitna ng lahat ng kalat sa mundo, ikaw 'yung isa sa mga bagay na malinaw. Ikaw 'yung tahimik pero siguradong totoo.</p>
+                            
+                            <div class="message-highlight">
+                                <p><strong>Naalala mo 'yung sinasabi ko dati, na kahit minsan badtrip ako, kiss mo lang, ngingiti na ako? Hindi lang basta banat 'yun, love. Totoo 'yun. Kasi 'yung halik mo, parang reset button sa araw ko. Parang sinasabing "okay lang, andito ako." At bawat beses na ginagawa mo 'yun, para bang binubura mo lahat ng inis, ng pagod, ng kung ano mang bigat sa loob ko.</strong></p>
+                            </div>
+                            
+                            <p>Hindi ko alam kung anong meron sa'yo, pero 'pag nasa tabi kita, parang automatic nagiging maayos lahat. Kahit walang magarbong salita, kahit tahimik lang tayo, 'yung simpleng hawak mo sa kamay ko sapat na para mapaalala sakin na hindi ako nag-iisa.</p>
+                            
+                            <p>Love, sa totoo lang, hindi ako sanay sa ganitong klaseng connection. 'Yung hindi kailangan ng labis na paliwanag, pero pareho nating alam kung ano 'yung nararamdaman. 'Yung kahit simpleng "ingat ka" lang, ramdam ko na agad kung gaano mo ako pinapahalagahan.</p>
+                            
+                            <p>May mga gabi na iniisip ko, bakit ako 'yung pinili mo. Ang dami namang mas maganda, mas kalmado, mas consistent, pero ako pa rin 'yung pinili mong intindihin araw-araw. At doon, love, nagsisimula 'yung isa sa mga bagay na hindi ko matumbasan, 'yung effort mong manatili.</p>
+                            
+                            <p>Kasi totoo, hindi ako laging madali mahalin. Minsan mainit ulo ko, minsan wala ako sa mood, minsan hindi ko alam kung anong gusto ko. Pero kahit gano'n, hindi mo ako ginawang problema. Ginawa mo akong parte ng solusyon.</p>
+                            
+                            <p>At dun ko mas lalo pang nakita kung gano'n ka kaiba. Hindi mo tinatakbuhan 'yung mahirap, hindi ka umaalis 'pag hindi ako okay. Nandyan ka, steady, kalma, marupok minsan pero matatag pa rin.</p>
+                            
+                            <div class="message-promise">
+                                <p><strong>Alam mo love, natutunan ko sa'yo 'yung halaga ng pagiging tahimik. Kasi dati, akala ko love lang 'yung puro kilig. Pero sa'yo ko naranasan 'yung klase ng pagmamahal na hindi kailangan sumigaw para maramdaman. 'Yung love na steady lang, hindi nawawala, hindi napapagod, hindi nagmamadali.</strong></p>
+                            </div>
+                            
+                            <p>'Yung simpleng "andito lang ako" galing sa'yo, love, parang payong sa ulan. Hindi mo kailangan sabihin nang paulit-ulit, kasi sapat na na nararamdaman ko sa bawat araw.</p>
+                            
+                            <p>At kung sakaling dumating 'yung mga oras na pagod ka na, gusto kong maalala mo 'to: hindi mo kailangang maging okay agad. Hindi mo kailangang magpanggap. Nandito ako, hindi lang para sa good days, kundi para sa mga araw na mabigat din sa'yo.</p>
+                            
+                            <p>Hindi ko man kayang ayusin lahat, pero kaya kong samahan ka habang inaayos mo. Kaya kong maging balikat mo kapag pagod ka. Kaya kong maging tahimik habang hinahanap mo ulit sarili mo. Kasi hindi kita gustong baguhin, gusto lang kitang samahan.</p>
+                            
+                            <p>Love, kung alam mo lang kung gaano ako nagpapasalamat sa'yo. Kasi dahil sa'yo, natutunan kong maging mas mabait sa mundo. Natutunan kong hindi lahat kailangang labanan, kasi minsan, sapat na 'yung mahalin ng tama.</p>
+                            
+                            <div class="message-final">
+                                <p>At kung sakali man dumating 'yung panahon na magbago ang mundo, sana hindi magbago 'yung sa atin. Sana kahit sobrang dami nang nangyari, pareho pa rin tayong magtatagpo sa dulo. Sana kahit maubos lahat ng lakas ko, ikaw pa rin 'yung gusto kong kausap bago ako matulog.</p>
+                                
+                                <p><strong>Kasi sa totoo lang, sa dami ng tao sa mundo, ikaw 'yung naging tahanan ko. Hindi dahil lagi kang perfect, kundi dahil ikaw 'yung pinakamatotoo.</strong></p>
+                                
+                                <p>Kaya kahit ilang ulit pang madapa, kahit ilang beses pa tayong mapagod, sana 'wag kang bibitaw. Kasi ako, hindi. Hanggang kaya ko, pipiliin at pipiliin pa rin kita.</p>
+                                
+                                <p>At kung sakali man dumating ang araw na hindi na ako ganito ka-expressive, sana maalala mo 'tong mga salitang 'to. Hindi man araw-araw nasasabi, pero araw-araw kong nararamdaman.</p>
+                                
+                                <p>Hindi ko kailangang ipangako ang forever, kasi gusto kong ipakita siya araw-araw, sa maliit na paraan. Sa simpleng pag-stay, sa simpleng "kumain ka na?", sa simpleng pagyakap kapag tahimik ang gabi.</p>
+                                
+                                <p><em>Kasi love, sa dulo ng lahat, ikaw pa rin. Hindi dahil sanay ako sayo, kundi dahil ikaw 'yung gusto kong piliin kahit paulit-ulit.</em></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Our Memories -->
+        <section id="memories" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h1>📸 Our Beautiful Memories</h1>
+                    <div class="hearts-decoration">💞 🥰 💞</div>
+                </div>
+                <div class="memories-grid" id="memoriesGrid">
+                    <!-- Photos and videos will be loaded here -->
+                </div>
+                <div class="media-modal" id="mediaModal">
+                    <div class="modal-overlay"></div>
+                    <div class="modal-media-content">
+                        <button class="close-modal">&times;</button>
+                        <div class="media-container"></div>
+                        <div class="media-nav">
+                            <button class="prev-media">❮</button>
+                            <button class="next-media">❯</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: My Notes -->
+        <section id="notes" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h1>💭 My Notes for You</h1>
+                    <div class="hearts-decoration">💌 💝 💌</div>
+                </div>
+                <div class="notes-container">
+                    <div class="note-card">
+                        <h3>Things I Love About You</h3>
+                        <ul>
+                            <li>Baby, di ko alam anong meron sayo pero every time I see you, tahimik mundo ko, swear.</li>
+                            <li>You got that vibe na kahit pagod ako, gumagaan lahat, fr.</li>
+                            <li>Pag nginitian mo ako, parang ang dali ulit mabuhay.</li>
+                            <li>You make me feel like I'm exactly where I need to be, right next to you.</li>
+                        </ul>
+                    </div>
+                    <div class="note-card">
+                        <h3>Our Special Moments</h3>
+                        <ul>
+                            <li>Real talk, love, yung mga memory natin, di basta-basta, nasa puso 'to, not just sa mind.</li>
+                            <li>Kahit simpleng lakad lang, parang music video sa utak ko.</li>
+                            <li>Alam mo yung tawa mo, yun yung track na gusto kong paulit-ulitin.</li>
+                            <li>Every time I'm with you, everything feels lighter, parang walang problema, just us vibin.</li>
+                        </ul>
+                    </div>
+                    <div class="note-card">
+                        <h3>Promises to You</h3>
+                        <ul>
+                            <li>Baby girl, I ain't perfect, but I'm real, no cap, no flex, just me.</li>
+                            <li>Pag sinabi kong ikaw lang, di yun laro, yun yung truth na tinitibok ng puso ko.</li>
+                            <li>Whatever happens, we ridin, no switchin, no fakin.</li>
+                            <li>Kahit tahimik ako minsan, wag ka magduda, cause in my silence, ikaw pa rin yung nasa isip ko.</li>
+                            <li>If life gets heavy, chill, we locked in for life, baby.</li>
+                        </ul>
+                    </div>
+                    <div class="note-card">
+                        <h3>Dreams of Us</h3>
+                        <ul>
+                            <li>Lowkey dream ko lang naman, ikaw yung katabi ko habang umaabot tayo sa goals natin.</li>
+                            <li>Gusto ko yung mornings na ikaw yung una kong makita, nights na ikaw yung huli kong kausap.</li>
+                            <li>Pagdating ng time na everything makes sense, gusto ko nandun ka pa rin beside me, proud of me.</li>
+                            <li>Simple lang pangarap ko, peace, success, at ikaw sa tabi ko habang nagvavibe sa life.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Our Music -->
+        <section id="music" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h1>🎵 Our Soundtrack</h1>
+                    <div class="hearts-decoration">🎶 💖 🎶</div>
+                </div>
+                <div class="music-player">
+                    <div class="current-song">
+                        <h3 id="currentSongTitle">Select a song</h3>
+                        <div class="music-controls">
+                            <button id="prevBtn">⏮</button>
+                            <button id="playPauseBtn">▶</button>
+                            <button id="nextBtn">⏭</button>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress"></div>
+                            </div>
+                            <div class="time-display">
+                                <span id="currentTime">0:00</span>
+                                <span id="totalTime">0:00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="playlist">
+                        <div class="song-item" data-src="assets/music/TINGIN 2.mp3">
+                            <div class="song-info">
+                                <h4>Tingin</h4>
+                                <p>Our startup song 💕</p>
+                            </div>
+                        </div>
+                        <div class="song-item" data-src="assets/music/SANDALI.mp3">
+                            <div class="song-info">
+                                <h4>Sandali</h4>
+                                <p>For my notes 📝</p>
+                            </div>
+                        </div>
+                        <div class="song-item" data-src="assets/music/Bubog - Cup of Joe [Official Lyric Video].mp3">
+                            <div class="song-info">
+                                <h4>Bubog</h4>
+                                <p>For my regret 💔</p>
+                            </div>
+                        </div>
+                        <div class="song-item" data-src="assets/music/Cup of Joe - Sinderela (Official Lyric Video).mp3">
+                            <div class="song-info">
+                                <h4>Sinderela</h4>
+                                <p>For motivation 💪</p>
+                            </div>
+                        </div>
+                        <div class="song-item" data-src="assets/music/Cup of Joe - Mananatili (Official Music Video).mp3">
+                            <div class="song-info">
+                                <h4>Mananatili</h4>
+                                <p>For appreciation 🙏</p>
+                            </div>
+                        </div>
+                        <div class="song-item" data-src="assets/music/Pahina (Live at The Cozy Cove) - Cup of Joe.mp3">
+                            <div class="song-info">
+                                <h4>Pahina</h4>
+                                <p>For love letter 💕</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Floating Cats Animation -->
+        <div class="floating-cats">
+            <div class="cat"><img src="assets/cats/03fc61cdb3fbb12a3bd6dd41963a0895.jpg" alt="cat"></div>
+            <div class="cat"><img src="assets/cats/281a1bcee61bc59badf22a76d5e1b7f0.jpg" alt="cat"></div>
+            <div class="cat"><img src="assets/cats/download (1).png" alt="cat"></div>
+            <div class="cat"><img src="assets/cats/download (2).png" alt="cat"></div>
+            <div class="cat"><img src="assets/cats/download (3).png" alt="cat"></div>
+            <div class="cat"><img src="assets/cats/download (4).png" alt="cat"></div>
+            <div class="cat"><img src="assets/cats/download (5).png" alt="cat"></div>
+            <div class="cat"><img src="assets/cats/download.png" alt="cat"></div>
+            <div class="cat"><img src="assets/cats/f1c4a7b6812b61edb23ffdfa9ece8276.jpg" alt="cat"></div>
+        </div>
+    </div>
+
+    <!-- Regret Message Modal -->
+    <div id="regretModal" class="regret-modal" style="display: none;">
+        <div class="regret-modal-overlay"></div>
+        <div class="regret-modal-content">
+            <button class="close-regret-modal">&times;</button>
+            <div class="regret-message-container">
+                <h2>My Deepest Regret</h2>
+                <div class="regret-message-text">
+                    <p>Hindi ko alam kung saan ako magsisimula. Tahimik na 'yung paligid pero ang ingay ng isip ko. Parang bawat sulok ng kwarto may alaala mo. Minsan iniisip ko, baka deserve ko talaga 'tong tahimik na gabi na walang kasabay kasi ito 'yung bunga ng lahat ng mali kong ginawa.</p>
+                    
+                    <p>Hindi ko naman sinadyang masira ang lahat. Pero minsan kahit hindi mo sinasadya nagagawa mo pa rin. At ako 'yung ebidensya niyon. Ako 'yung taong binalaan mo na pinagtiwalaan mo pa rin tapos ako rin 'yung sumira sa'yo.</p>
+                    
+                    <p>Naalala ko pa 'yung una kitang nakilala. Ikaw 'yung tipo ng tao na hindi mo makakalimutan kahit isang beses mo lang makita. Maingay, masayahin, parang may sariling araw sa loob ng katawan. Ako naman 'yung tahimik lang, 'yung tipong mas pinipiling manood kaysa magsalita. Pero nung dumating ka, bigla akong nagising. Parang may kulay ulit 'yung mundo na dati puro abo lang.</p>
+                    
+                    <p>Hindi ko alam kung paano tayo nauwi sa pagiging tayo. Isang gabi lang nagkausap tayo nang totoo, walang filter, walang hiya. Doon nagsimula 'yung "tayo". Mabilis, totoo, parang natural lang. At sa unang pagkakataon naramdaman kong may taong nakakaintindi sa'kin kahit hindi ko sabihin lahat.</p>
+                    
+                    <p>Ang sarap pala sa feeling ng may nagmamahal sa'yo nang ganun. 'Yung tipong kahit wala kang maibigay, kahit tahimik ka lang, sapat ka. At ikaw 'yon. Ikaw 'yung taong nagpakita sa'kin na hindi ko kailangang maging perpekto para mahalin.</p>
+                    
+                    <div class="message-highlight">
+                        <p><strong>Pero ako 'yung sumira noon. Hindi ko na mabilang kung ilang beses. Sa una in denial pa ako. Akala ko kaya kong itago, kaya kong kontrolin, kaya kong sabihing wala lang. Pero habang tumatagal, mas lalo akong lumalayo sa'yo. At habang nilalayo ko sarili ko, mas lumalalim 'yung sugat mo. Hanggang sa dumating 'yung araw na napagod ka na rin.</strong></p>
+                    </div>
+                    
+                    <p>Akala ko noon madali lang humingi ng tawad. Akala ko kapag sinabi mong "sorry", mawawala 'yung bigat. Pero hindi pala. Kasi ang totoo, kahit ilang beses mo sabihin 'yon, hindi naman 'yon nakakabura ng ginawa mo. Ang sakit mo hindi mo lang iniwan sa kanya, dinala mo rin sa sarili mo.</p>
+                    
+                    <p>Simula nung nawala ka, ang dami kong natutunan. Na hindi mo pala makikita agad 'yung halaga ng tao habang andiyan pa siya. Na minsan kailangan mo munang mawala lahat para maintindihan kung gaano ka nawalan. Na 'yung mga simpleng bagay tulad ng tawag mo bago matulog, 'yung pag-aalala mo pag di ako nagrereply, 'yung tawa mong nakakainis minsan pero nakaka-miss pala, lahat 'yon hindi na mauulit.</p>
+                    
+                    <p>Minsan naiisip ko kung anong ginagawa mo ngayon. May bago ka na bang kinakausap? Masaya ka na ba talaga? May ibang tao na bang nakapagpatawa sa'yo ng gano'n din? Hindi ko alam pero gusto kong isipin na oo. Gusto kong isipin na kahit papaano nahanap mo 'yung kapayapaan na hindi ko naibigay.</p>
+                    
+                    <div class="message-quote">
+                        <p>"Hindi ko na rin alam kung karapatan ko pang manghingi ng tawad. Pero gusto kong subukan pa rin kahit para lang masabi ko na alam ko kung gaano ako nagkamali. Alam ko kung gaano ka nasaktan. Alam ko kung gaano ako naging duwag."</p>
+                    </div>
+                    
+                    <p>Ang totoo natatakot ako. Hindi dahil baka hindi mo na ako mapatawad kundi dahil baka makalimutan mo na ako. Baka dumating 'yung araw na kapag narinig mo pangalan ko, wala ka nang maramdaman kahit konti. Kasi pag dumating 'yung araw na 'yon, ibig sabihin tapos na talaga tayo.</p>
+                    
+                    <p>Naaalala ko pa 'yung mga huling araw natin. Tahimik ka na lang, hindi na kagaya dati. Wala ka nang gana makipag-usap pero pinipilit mo pa rin kasi ayaw mong sumuko. Ako naman parang wala sa sarili, pilit pa ring binabalewala 'yung halatang sakit mo. Hanggang sa tuluyan kang naubos. At nung nawala ka, doon ko lang naramdaman 'yung tunay na kabigatan ng salitang "wala na".</p>
+                    
+                    <p>Ang hirap pala tanggapin 'yung katotohanan na ako 'yung dahilan kung bakit ka hindi na naniniwala sa mga salitang "hindi ko na uulitin" at "ikaw lang". Kasi ginamit ko 'yon nang paulit-ulit hanggang sa mawalan na ng halaga.</p>
+                    
+                    <div class="message-reflection">
+                        <p>Ngayon tuwing napapatingin ako sa salamin, hindi ko na kilala 'yung nakikita ko. Parang 'yung mga mata ko may dala pa ring pagod mo, may bakas pa ng luha mo. Wala akong magawa kundi tanggapin na ito na 'yung resulta ng mga pinili ko. Na ito 'yung karma ng taong sinayang ang totoo.</p>
+                    </div>
+                    
+                    <p>May mga araw na naiisip kong mag-message ulit. Pero natatakot ako. Hindi dahil baka galit ka pa rin kundi dahil baka okay ka na. Kasi kung okay ka na, ayoko nang guluhin 'yon. Mas gusto kong makita kang payapa kahit ako 'yung dahilan ng mga sugat mo noon.</p>
+                    
+                    <p>Pero sana kung sakaling mapunta man sa'yo 'tong sulat na 'to, gusto ko lang malaman mo na hindi ako nagsisisi na nakilala kita. Nagsisisi ako sa mga ginawa ko oo, pero hindi sa pagmamahal ko. Kasi totoo 'yon. Kahit paano ko pa sinira, hindi ko maitatanggi na minahal kita sa paraan na kaya ko noon kahit mali.</p>
+                    
+                    <div class="message-promise">
+                        <p><strong>At ngayon gusto kong mahalin ka sa tamang paraan.</strong></p>
+                    </div>
+                    
+                    <p>Kasi minsan hindi mo na kailangan bumalik para mahalin ang tao. Minsan sapat na 'yung matutunan mo kung paano mo dapat siya minahal noon. Sapat na 'yung alam mong kung sakaling magkita kayo ulit, hindi mo na siya masasaktan.</p>
+                    
+                    <p>Sana kahit wala na ako sa tabi mo, maramdaman mo pa rin 'yung totoo kong sorry. Sana malaman mo na bawat araw na lumilipas, sinusubukan kong ayusin 'yung sarili kong sinira ko rin. Para kung dumating man 'yung araw na magkita tayo ulit, hindi ka na makakakita ng lalaking duwag. Makikita mo na 'yung lalaking kaya nang manindigan sa pagmamahal niya.</p>
+                    
+                    <p>Hindi ko alam kung anong mangyayari sa atin. Pero kung sakali man gusto ko lang malaman mo 'to: hindi kita kinalimutan. Kahit ilang taon pa ang lumipas, kahit gaano pa karaming tao ang dumaan, may parte pa rin sa'kin na ikaw lang ang may hawak.</p>
+                    
+                    <p>Hindi na ako umaasa ng "tayo" ulit. Gusto ko lang mapatawad mo ako kahit hindi mo sabihin. Gusto ko lang maramdaman mong sincere ako. Kasi kung kaya ko lang balikan lahat babaguhin ko. Pero hindi na kaya. Kaya ang kaya ko na lang ay magbago para sa sarili ko at magdasal na sana maging masaya ka.</p>
+                    
+                    <p>Sana 'yung mga susunod na araw mo punong-puno ng mga bagay na hindi ko na naibigay. Sana 'yung mga yakap mo galing sa taong hindi katulad ko, 'yung hindi mo kailangang pagdudahan. Sana maramdaman mo ulit kung paano magmahal nang walang takot.</p>
+                    
+                    <p>At kung sakali man isang araw marinig mo ulit ang pangalan ko, sana hindi na siya magdala ng sakit. Sana magdala na lang siya ng ngiti kahit sandali kasi kahit papaano naging totoo rin naman tayo.</p>
+                    
+                    <div class="message-final">
+                        <p>Mahal pa rin kita pero hindi na tulad dati. Hindi na 'yung gusto kitang balikan kundi 'yung mahal kita dahil tinuruan mo akong magmahal nang totoo.</p>
+                        
+                        <p>Salamat kasi kahit nasaktan kita minahal mo pa rin ako noon. Salamat kasi kahit ang dami kong mali binigyan mo ako ng pagkakataong maramdaman kung ano 'yung totoo. Salamat kasi kahit hindi na ako bahagi ng ngayon mo, ako pa rin 'yung natutong maging mas mabuting tao dahil sa'yo.</p>
+                        
+                        <p>Kung sakaling dumating 'yung araw na magkita tayo hindi ko alam kung anong mararamdaman ko. Pero siguro ngingitian na lang kita. Kasi kahit masakit masaya ako na nakilala kita.</p>
+                        
+                        <p>At kung sakali man na may makausap ka na ulit, na magmahal ka ulit, sana hindi mo na kailangan pagdaanan 'yung sakit na binigay ko. Sana siya na 'yung taong hindi mo kailangang pagdudahan. Sana siya na 'yung taong marunong magpahalaga.</p>
+                        
+                        <p><em>Kasi deserve mo 'yon.</em></p>
+                        
+                        <p>At ako okay na ako sa ganitong tahimik. Okay na ako sa pag-alala sa'yo sa gabi, okay na ako sa mga alaala na paulit-ulit kong iniikot sa isip ko. Kasi kahit masakit, totoo. At minsan sapat na 'yung totoo.</p>
+                        
+                        <p><strong>Kung maririnig mo man 'to sa hangin o mabasa mo man sa kung saan, sana maramdaman mo na mahal pa rin kita sa paraang marunong na, sa paraang hindi na makakasakit.</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script-new.js?v=20241024-v2"></script>
+</body>
+</html>
